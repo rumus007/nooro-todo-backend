@@ -1,0 +1,33 @@
+# Node
+node_modules/
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# TypeScript build
+dist/
+*.tsbuildinfo
+
+# Env & local config
+.env
+.env.local
+.env.*.local
+.envrc
+.direnv/
+
+# Coverage / temp
+coverage/
+.tmp/
+.cache/
+
+# Prisma
+prisma/*.db
+prisma/*.sqlite
+prisma/*.db-journal
+
+
+
+
